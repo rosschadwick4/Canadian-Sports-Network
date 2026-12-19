@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1422"><title>Northstar Sports</title>
+<meta name="theme-color" content="#0b1422"><title>Canadian Sports Network</title>
 <style>
 :root{--bg:#0b1422;--panel:#121f31;--panel2:#192a40;--line:#263b55;--muted:#9aacc2;--text:#f3f6fb;--gold:#f5c451;--blue:#6da9ff;--green:#5bd39a}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#152944 0,#0b1422 55%);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -15,13 +15,13 @@ button,select,input{font:inherit;color:inherit}button,select,input{border:1px so
 @media(max-width:600px){header{padding:10px 13px}.brand strong{font-size:16px}.hero{display:block}.hero .toolbar{margin-top:12px}.wrap{padding:15px 12px 50px}}
 </style></head>
 <body>
-<header><div class="brand"><div class="mark">✦</div><div><strong>NORTHSTAR</strong><small>SPORTS · YOUR SPORTS HQ</small></div></div><div class="toolbar"><button id="refresh">↻ Refresh</button><button id="settingsQuick">⚙</button></div></header>
+<header><div class="brand"><div class="mark">✦</div><div><strong>CANADIAN SPORTS NETWORK</strong><small>SPORTS · YOUR SPORTS HQ</small></div></div><div class="toolbar"><button id="refresh">↻ Refresh</button><button id="settingsQuick">⚙</button></div></header>
 <div class="livebar" aria-label="Live games ticker"><div class="live-label"><span class="live-dot"></span> LIVE NOW</div><div class="ticker-track" id="liveTicker"><span class="ticker-empty">Checking live games…</span></div></div>
 <main class="wrap">
 <nav class="nav" id="nav"></nav>
 <div class="hero"><div><div class="eyebrow">YOUR TEAMS. YOUR GAME.</div><h1 id="pageTitle">The scoreboard</h1><div class="muted" id="subtitle">A Canadian-first view of the sports world.</div></div><div class="toolbar"><div class="date-nav"><button id="prevDate" type="button" aria-label="Previous day" title="Previous day">‹</button><input type="date" id="datePick"><button id="nextDate" type="button" aria-label="Next day" title="Next day">›</button></div><button id="tomorrowGames" type="button">Tomorrow’s games</button><select id="league"><option value="all">All leagues</option><option value="nhl">NHL</option><option value="nfl">NFL</option><option value="nba">NBA</option><option value="mlb">MLB</option></select></div></div>
 <section id="content"></section>
-<div class="footer">NORTHSTAR SPORTS · YOUR GAME. YOUR TEAMS. YOUR NORTH STAR.<br>Scores and broadcast listings are supplied by public ESPN feeds where provided. Broadcast availability and regional restrictions may vary; check your local provider.</div>
+<div class="footer">CANADIAN SPORTS NETWORK SPORTS · YOUR GAME. YOUR TEAMS. YOUR NORTH STAR.<br>Scores and broadcast listings are supplied by public ESPN feeds where provided. Broadcast availability and regional restrictions may vary; check your local provider.</div>
 </main>
 <script>
 const TABS=['Scores','Standings','Stats','Combat','Salary Cap','Matchup Edges','News','Settings'];
